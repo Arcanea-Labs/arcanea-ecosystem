@@ -2,7 +2,7 @@
 
 **Document ID:** PRD-ARC-2026-001  
 **Status:** APPROVED & LOCKED  
-**Product Lead:** Frank / Arcanea Labs B.V.  
+**Product Lead:** Frank / Starlight Intelligence (eenmanszaak)  
 **Target Release:** Q4 2026 – Q1 2027  
 **Canonical Anchor:** `C:/Users/frank/starlight/repos/arcanea-ecosystem`  
 

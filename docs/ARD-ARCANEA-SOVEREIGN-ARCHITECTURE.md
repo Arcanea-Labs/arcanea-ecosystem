@@ -139,5 +139,5 @@ graph TD
 ## 5. Security & Isolation Architecture
 
 1. **Local-First Privacy Guard**: Client code never transmits raw file paths or unapproved documents.
-2. **C2PA Cryptographic Signature Pipeline**: All image and video generations are signed with Arcanea Labs B.V. cryptographic keys embedding manifest provenance.
+2. **C2PA Cryptographic Signature Pipeline**: All image and video generations are signed with Starlight Intelligence (eenmanszaak) cryptographic keys embedding manifest provenance.
 3. **Zero Secrets in Git**: Enforced via pre-commit hooks running `gitleaks` and Infisical secret management.
